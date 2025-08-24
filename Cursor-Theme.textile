@@ -10,6 +10,7 @@ env = XCURSOR_SIZE,20
 
 
 
+
 If don't go, try this:
 
 exec-once = hyprctl setcursor [THEME] [SIZE]
