@@ -2,7 +2,7 @@ Minimalist Wallpapers Website: https://wallpapercat.com/minimalist-wallpapers#lo
 
 After downloading wallpaper:
 
-sudo yay -S sssw --noconfirm #Download the Wallpaper Engine
+sudo pacman -S sssw --noconfirm #Download the Wallpaper Engine
 swww-daemon #Run Wallpaper Engine
 .config/hypr/hyprland.conf -> exec-once = swww-daemon #Auto-Runs Wallpaper Engine
 
